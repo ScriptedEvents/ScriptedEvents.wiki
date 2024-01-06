@@ -83,6 +83,8 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `PLAYERDATA` - Retrieves the value of a key from a player's player data.
 * `RANDOMROOM` - Gets the RoomType of a random room. Can be filtered by zone.
 * `SHOW` - Reveal certain properties about the players in a player variable.
+* `FILTER` - Filters a player variable by a certain type.
+* `INDEXVAR` - Indexes a player variable and gets ONE player at the specified position.
 
 #### Round Time
 * `LOBBYTIME` - The amount of time remaining before the round starts. -1 if round already started.
