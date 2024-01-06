@@ -97,12 +97,11 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `MTFSPAWNS` - Total amount of Mobile Task Force respawns.
 * `NEXTWAVE` - The next team to spawn, either NineTailedFox, ChaosInsurgency, or None.
 * `NTFTICKETS` - NTF spawn tickets.
-
 * `RESPAWNEDPLAYERS` - Amount of players that were respawned. This variable will not function before the first respawn wave.
 * `TIMESINCELASTWAVE` - Amount of time since the last respawn wave, in seconds. **If a respawn wave has not occurred yet, this value will be very large.**
 * `TIMEUNTILNEXTWAVE` - Amount of time until the next respawn wave, in seconds.
 * `TOTALWAVES` - Total amount of respawn waves.
-* `WAVERESPAWNING} - Whether or not a wave has respawned within the last 5 seconds.
+* `WAVERESPAWNING` - Whether or not a wave has respawned within the last 5 seconds.
 
 ### Boolean variables
 Each variable below supports adding an `!` before it, which flips the check (Eg. `{!CASSIESPEAKING}` will return True if cassie is *not* speaking).
