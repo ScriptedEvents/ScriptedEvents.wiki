@@ -2,15 +2,17 @@ Custom Commands allow you to define scripts to run when a user runs a specific c
 
 The following is the required structure in the plugin's configs.
 ```
-  commands:
-  - name: 'Test'
-    description: ""
-    permission: ""
-    type: PlayerConsole
-    run:
-    - 'Script1'
-    - 'Script2'
-    - 'Script3'
+commands:
+- name: 'test'
+  enabled: true
+  description: 'This is an test command'
+  permission: ''
+  type: PlayerConsole
+  default_response: false
+  cooldown: -1
+  player_cooldown: -1
+  run:
+  - 'setrole'
 ```
 
 The parameters are as follows.
