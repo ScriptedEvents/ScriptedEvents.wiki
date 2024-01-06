@@ -53,11 +53,6 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `PLAYERSDEAD` - The amount of dead players in the server.
 * `SERVERSTAFF` - The amount of staff on the server (RA access)
 
-#### Player Count
-* `PLAYERS` - Total amount of players.
-* `PLAYERSALIVE` - The amount of players currently alive.
-* `PLAYERSDEAD` - The amount of players currently dead.
-
 #### Kills and Deaths
 * `KILLS` - Total amount of kills in the round.
 * `SCPKILLS` - Total amount of SCP kills in the round.
