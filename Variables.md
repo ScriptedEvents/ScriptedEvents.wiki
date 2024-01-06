@@ -77,8 +77,8 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `ROUNDINPROGRESS` - Whether or not the round is in progress.
 * `ROUNDMINUTES` - Length of round in minutes.
 * `ROUNDSECONDS` - Length of round in seconds.
-* `ROUNDSTARTED}` - Whether or not the round has started.
-* `UPTIMEROUND}` - The amount of rounds that have progressed since the server has started.
+* `ROUNDSTARTED` - Whether or not the round has started.
+* `UPTIMEROUND` - The amount of rounds that have progressed since the server has started.
 
 #### Tickets & Respawns
 * `NTFTICKETS` - NTF spawn tickets.
