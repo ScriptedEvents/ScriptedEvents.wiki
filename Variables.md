@@ -68,8 +68,17 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `SCIENTISTESCAPES` - Total amount of Scientist escapes.
 
 #### Server Info
+* `HEAVILYMODDED` - Whether or not this server is heavily modded.
+* `IP` - This server's IP address.
 * `PORT` - The port of the server.
 * `MAXPLAYERS` - The maximum amount of players on the server.
+
+#### Strings
+* `C` - Convert a player variable into a format to use with commands.
+* `LEN` - Reveals the length of a player variable.
+* `PLAYERDATA` - Retrieves the value of a key from a player's player data.
+* `RANDOMROOM` - Gets the RoomType of a random room. Can be filtered by zone.
+* `SHOW` - Reveal certain properties about the players in a player variable.
 
 #### Round Time
 * `LOBBYTIME` - The amount of time remaining before the round starts. -1 if round already started.
@@ -80,13 +89,20 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `ROUNDSTARTED` - Whether or not the round has started.
 * `UPTIMEROUND` - The amount of rounds that have progressed since the server has started.
 
-#### Tickets & Respawns
-* `NTFTICKETS` - NTF spawn tickets.
+#### Tickets & Respawn Waves
+* `CHAOSSPAWNS}` - Total amount of Chaos Insurgency respawns.
 * `CHAOSTICKETS` - NTF spawn tickets.
+* `LASTRESPAWNTEAM` - The most recent team that spawn.
+* `LASTRESPAWNUNIT` - The most recent team's unit name.
+* `MTFSPAWNS` - Total amount of Mobile Task Force respawns.
+* `NEXTWAVE` - The next team to spawn, either NineTailedFox, ChaosInsurgency, or None.
+* `NTFTICKETS` - NTF spawn tickets.
+
 * `RESPAWNEDPLAYERS` - Amount of players that were respawned. This variable will not function before the first respawn wave.
 * `TIMESINCELASTWAVE` - Amount of time since the last respawn wave, in seconds. **If a respawn wave has not occurred yet, this value will be very large.**
 * `TIMEUNTILNEXTWAVE` - Amount of time until the next respawn wave, in seconds.
 * `TOTALWAVES` - Total amount of respawn waves.
+* `WAVERESPAWNING} - Whether or not a wave has respawned within the last 5 seconds.
 
 ### Boolean variables
 Each variable below supports adding an `!` before it, which flips the check (Eg. `{!CASSIESPEAKING}` will return True if cassie is *not* speaking).
