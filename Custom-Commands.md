@@ -1,5 +1,5 @@
 Custom Command allow you to create special commands in config, which can have different behaviours.
-If you set `cooldown` or `player_cooldown` to a value of 0, the command will not be registered. Instead, you can use a value of -1.
+You can only use either `cooldown` or `player_cooldown`. If you set `cooldown` to 1 or 0, you must set the other one to -1 to disable it. The reverse is also true.
 
 The plugin's configs must adhere to the following structure.
 ```
