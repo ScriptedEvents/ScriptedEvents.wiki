@@ -62,6 +62,8 @@ ScriptedEvents has two main uses:
 ## Round-Rules Actions
 * [DISABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DISABLE)
 * [ENABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/ENABLE)
+* [DISABLEPLAYER](https://github.com/Thundermaker300/ScriptedEvents/wiki/DISABLEPLAYER)
+* [ENABLEPLAYER](https://github.com/Thundermaker300/ScriptedEvents/wiki/ENABLEPLAYER)
 * [INFECTRULE](https://github.com/Thundermaker300/ScriptedEvents/wiki/INFECTRULE)
 * [DELINFECTRULE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELINFECTRULE)
 * [SPAWNRULE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SPAWNRULE)
