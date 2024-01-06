@@ -30,7 +30,7 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `DAYOFMONTH` - Current day of the month (1-31).
 * `DAYOFWEEK` - Current day of the week (1-7).
 * `DAYOFYEAR` - Current day of the year (1-366).
-* `{HOUR}` - The current real-world hour, from (0-23).
+* `HOUR` - The current real-world hour, from (0-23).
 * `MONTH` - Current month. (1-12).
 * `YEAR` - Current year. (1-9999).
 * `TICK` - Amount of seconds that have passed since Jan 1st, 1970 (epoch).
