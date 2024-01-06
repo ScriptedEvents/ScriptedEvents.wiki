@@ -74,6 +74,10 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `MAXPLAYERS` - The maximum amount of players on the server.
 
 #### Strings
+* `LASTRESPAWNTEAM` - The most-recently spawned team. This variable will not function before the first respawn wave.
+* `LASTRESPAWNUNIT` - The unit name of the most-recently spawned team. This variable will not function before the first respawn wave.
+* `NEXTWAVE` - The next wave that is going to spawn. Options: `None` (not determined), `ChaosInsurgency`, `NineTailedFox`.
+* `IP`- The IP of the server.
 * `C` - Convert a player variable into a format to use with commands.
 * `LEN` - Reveals the length of a player variable.
 * `PLAYERDATA` - Retrieves the value of a key from a player's player data.
@@ -115,12 +119,6 @@ Each variable below supports adding an `!` before it, which flips the check (Eg.
 * `WARHEADDETONATED` - True if the warhead has detonated.
 * `WAVERESPAWNING` - True if a wave just respawned recently (within 5 seconds).
 * `HEAVILYMODDED` - True if the server is heavily modded.
-
-### String variable
-* `LASTRESPAWNTEAM` - The most-recently spawned team. This variable will not function before the first respawn wave.
-* `LASTRESPAWNUNIT` - The unit name of the most-recently spawned team. This variable will not function before the first respawn wave.
-* `NEXTWAVE` - The next wave that is going to spawn. Options: `None` (not determined), `ChaosInsurgency`, `NineTailedFox`.
-* `IP`- The IP of the server.
 
 ### Player variables
 These variables __CANNOT__ be used in normal commands, and can only be used in parameters that are expecting players (such as the first parameter of the `SETROLE` action).
