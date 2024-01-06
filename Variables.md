@@ -131,20 +131,17 @@ These variables __CANNOT__ be used in normal commands, and can only be used in p
 * `GUARDS` - The amount of facility guards alive. Equivalent to {FACILITYGUARD}
 * `FACILITYGUARD` - The amount of FacilityGuard alive.
 * `SCIENTIST` - The amount of Scientist alive.
-
 * `MTF` - The amount of MTF alive.
 * `MTFANDGUARDS` - The amount of facility guards & MTF alive.
 * `NTFCAPTAIN` - The amount of NtfCaptain alive.
 * `NTFPRIVATE` - The amount of NtfPrivate alive.
 * `NTFSERGEANT` - The amount of NtfSergeant alive.
 * `NTFSPECIALIST` - The amount of NtfSpecialist alive.
-
 * `CI` - The amount of Chaos Insurgency alive.
 * `CHAOSCONSCRIPT` - The amount of ChaosConscript alive.
 * `CHAOSMARAUDER` - The amount of ChaosMarauder alive.
 * `CHAOSREPRESSOR` - The amount of ChaosRepressor alive.
 * `CHAOSRIFLEMAN` - The amount of ChaosRifleman alive.
-
 * `SCP049` - The amount of Scp049 alive.
 * `SCP0492` - The amount of Scp0492 alive.
 * `SCP079` - The amount of Scp079 alive.
@@ -154,10 +151,8 @@ These variables __CANNOT__ be used in normal commands, and can only be used in p
 * `SCP3114` - The amount of Scp3114 alive.
 * `SCP939` - The amount of Scp939 alive.
 * `SCPS` - The amount of SCPs alive.
-
 * `SH` - The amount of Serpent's Hand alive (always 0 if the plugin is not installed).
 * `UIU` - The amount of UIU alive (always 0 if the plugin is not installed).
-
 * `TUTORIAL` - The amount of Tutorial alive.
 * `CUSTOMROLE` - The amount of CustomRole alive.
 * `FILMMAKER` - The amount of Filmmaker alive.
