@@ -43,15 +43,15 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `SURFACE` - Every player on the surface.
 * `POCKET` - Every player in the pocket dimension.
 
-#### Role Count
-* Each individual RoleType can be used as a variable to count the amount of players alive. Eg, `{NTFCAPTAIN}` to count the amount of alive captains.
-* `CI` - Total amount of alive Chaos Insurgency.
-* `GUARDS` - Total amount of alive facility guards.
-* `MTF` - Total amount of alive MTF, not including guards.
-* `MTFANDGUARDS` - Total amount of alive MTF and guards.
-* `SCPS` - Total amount of alive SCPs.
-* `SH` - Total amount of alive Serpent's Hand (always 0 if the plugin is not installed).
-* `UIU` - Total amount of alive Unusual Incidents Units (always 0 if the plugin is not installed).
+### Player Count
+* `HUMANS` - The amount of humans that are currently alive.
+* `INROOM` - The amount of players in the specified room.
+* `NONE` - Will always be an empty variable with no players.
+* `NPCS` - The amount of NPCs in the server.
+* `PLAYERS` - The amount of players in the server.
+* `PLAYERSALIVE` - The amount of alive players in the server.
+* `PLAYERSDEAD` - The amount of dead players in the server.
+* `SERVERSTAFF` - The amount of staff on the server (RA access)
 
 #### Player Count
 * `PLAYERS` - Total amount of players.
