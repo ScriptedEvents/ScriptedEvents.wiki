@@ -48,6 +48,7 @@ ScriptedEvents has two main uses:
 * [TICKET](https://github.com/Thundermaker300/ScriptedEvents/wiki/TICKET)
 * [TPDOOR](https://github.com/Thundermaker300/ScriptedEvents/wiki/TPDOOR)
 * [TPROOM](https://github.com/Thundermaker300/ScriptedEvents/wiki/TPROOM)
+* [TPSPAWN](https://github.com/Thundermaker300/ScriptedEvents/wiki/TPSPAWN)
 * [TPX](https://github.com/Thundermaker300/ScriptedEvents/wiki/TPX)
 * [WARHEAD](https://github.com/Thundermaker300/ScriptedEvents/wiki/WARHEAD)
 * [RESKIN](https://github.com/Thundermaker300/ScriptedEvents/wiki/Reskin)
