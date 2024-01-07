@@ -4,8 +4,8 @@ By default, variables defined in one script can be used in any other script. If 
 
 ## Variable Actions
 ### Create
-* [SAVEVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVEVARIABLE/) - Creates a variable.
-* [SAVEPLAYERVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVEPLAYERVARIABLE/) - Creates a player variable by combining a pre-existing player variable and a maximum value (optional).
+* [SAVE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVE) - Creates a variable.
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) - Using PlayerVar, you can create a variable containing one or more players and later modify it by adding or removing specific players from the list.
 
 ### Delete
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE/) - Deletes a previously defined variable.
@@ -19,7 +19,7 @@ WAITUNTIL {WAVERESPAWNING}
 STOPIF {LASTRESPAWNTEAM} = ChaosInsurgency
 
 # Grab one random respawned player and save them as a variable, "INTRUDER".
-SAVEPLAYERVARIABLE {INTRUDER} {RESPAWNEDPLAYERS} 1
+PLAYERVAR SAVE {INTRUDER} {RESPAWNEDPLAYERS} 1
 
 # Turn them into a CI
 SETROLE {INTRUDER} ChaosRepressor
@@ -28,5 +28,5 @@ SETROLE {INTRUDER} ChaosRepressor
 BROADCASTPLAYER {INTRUDER} 10 You're an NTF intruder. Go get 'em tiger!
 
 # Delete the variable so it isn't accidentally re-used later on.
-DELPLAYERVARIABLE {INTRUDER}
+PLAYERVAR DELETE {INTRUDER}
 ```
