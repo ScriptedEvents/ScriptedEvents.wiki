@@ -4,13 +4,13 @@ The `SIZE` action grants player control in a script.
 
 ## Usage
 ```
-SIZE <PLAYERS> <X> <Y> <Z>
+SIZE <PLAYERS> <SIZE X> <SIZE Y> <SIZE Z> [MAX]
 ```
-Re-scales players to match the provided dimensions.
+Sets all players to the given size.
 
 ## Arguments
 ### Players
-The players to resize.
+The players to rescale.
 
 ### X
 The x-dimension to size the player(s).
@@ -20,3 +20,6 @@ The x-dimension to size the player(s).
 
 ### Z
 The x-dimension to size the player(s).
+
+### Max
+The maximum amount of players to rescale (default: unlimited).
