@@ -9,7 +9,7 @@ Re-locates the current script position to the indicated TRUELINE if the conditio
 ### There are keywords that can be used in `<TRUELINE>`/`<FALSELINE>`:
 - NEXT - Advances to the next line without the need for labels.
 - START - Returns to the beginning of the script.
-- STOP - Halts the script.
+- STOP - Stops the script.
 
 ## Arguments
 ### True Label
