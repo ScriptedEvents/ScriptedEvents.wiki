@@ -15,3 +15,16 @@ The `!-- HELPRESPONSE` flag is added automatically to files generated via the `H
 
 ## Suppress Warnings
 The `!-- SUPPRESSWARNINGS` flag disables all non-fatal warnings from command execution.
+
+## Auto Run
+The `!-- AUTORUN` flag will make the script enable automatically with no input required.
+
+## Loop
+The `!-- LOOP` flag makes the script turn on again after finishing the execution.
+
+## Event
+The `!-- EVENT <event name>` flag will execute the script, when the EXILED event under the <event name> is triggered. 
+When used, it's possible that variables like `{EVPLAYER}`, `{EVATTACKER}` or `{EVITEM}` will be associated with the script.
+
+## Old GOTOIF
+The `!-- OLD-GOTOIF` flag brings back the old GOTOIF functionality. It is not going to be permament, so it's advised to update all scripts accordingly.
