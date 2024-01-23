@@ -1,15 +1,20 @@
-ScriptedEvents supports a wide range of condition operators, specifically in the [IF](https://github.com/Thundermaker300/ScriptedEvents/wiki/IF), [STOPIF](https://github.com/Thundermaker300/ScriptedEvents/wiki/STOPIF), and [WAITUNTIL](https://github.com/Thundermaker300/ScriptedEvents/wiki/WAITUNTIL) actions. These conditions allow for simple operations in order to yield or completely cancel a script if certain conditions are not met.
+ScriptedEvents supports a wide range of condition operators, specifically in the `IF`, `STOPIF`, and `WAITUNTIL` actions. These conditions allow for simple operations in order to yield or completely cancel a script if certain conditions are not met.
 
-It is highly encouraged that these are used in combination with [variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Variables).
+Conditions support the use of [variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Variables).
 
-## Conditions/Operators
-* `>` - Compares two numerical sides and returns true if the left side is greater than the right side.
-* `<` - Compares two numerical sides and returns true if the left side is less than the right side.
-* `=` - Compares two numerical sides and returns true if they are equal in value.
-* `!=` - Compares two numerical sides and returns false if they are equal in value.
+## Operators
+* `>`
+* `<`
+* `=`
+* `!=`
+* `>=` 
+* `<=`
 
-## AND/OR
+## AND/ON
 The keywords `AND` and `OR` can be used to join multiple conditions together into one single action (cases 6 - 10). By default, ANDs have higher priorities over ORs. However, parenthesis can be used to determine the order at which the operators are read (see cases 9 and 10 for examples of this).
+
+## IN/!IN
+The `IN` keyword will be TRUE if a string value is inside another string value. The `!IN` keyword is the opposite of `IN`.
 
 ## Examples
 ### Case 1
