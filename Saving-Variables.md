@@ -2,14 +2,20 @@ Scripted Events allows you to save variables, or values to be used later. As an 
 
 By default, variables defined in one script can be used in any other script. If you are intending to create script-unique variables, it is encouraged to prefix the variable names. On the flip side, since variables can be read and written to from any script, it is possible to create a form of value system by accessing the same variable in multiple different scripts.
 
+Variables are differentiated by two main types: the "Player" variable, which contains player information, and the "Classic" variable, which generates a string of numbers, encompassing everything except player data. They are distinguished during creation because when creating a Classic variable, you utilize the actions "SAVE" and "DELVARIABLE." However, when creating a Player variable, you only use "PLAYERVAR," which contains modes: SAVE, ADD, REMOVE, and DELETE.
+
 ## Variable Actions
 ### Create
 * [SAVE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVE) - Creates a variable.
-* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) - Using PlayerVar, you can create a variable containing one or more players and later modify it by adding or removing specific players from the list.
 
 ### Delete
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE/) - Deletes a previously defined variable.
-* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) - Using PlayerVar, you can delete a variable.
+
+## Player Variable Actions
+[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) SAVE - Saves a player to variable ane creates the variable.
+[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) DELETE - Deletes Variable. Only needed arguments are PLAYERVAR DELETE .{Player_Variable}
+[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) ADD - Adds a player to variable.
+[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) REMOVE - Oposite of add removes player from variable.
 
 ## Example
 The following example pulls a random NTF from a respawn wave, turns them into a Chaos, and shows them a broadcast.
