@@ -4,9 +4,12 @@ By default, variables defined in one script can be used in any other script. If 
 
 Variables are differentiated by two main types: the "Player" variable, which contains player information, and the "Classic" variable, which generates a string of numbers, encompassing everything except player data. They are distinguished during creation because when creating a Classic variable, you utilize the actions "SAVE" and "DELVARIABLE." However, when creating a Player variable, you only use "PLAYERVAR," which contains modes: SAVE, ADD, REMOVE, and DELETE.
 
+Local variables can be used in only one script. They are variables that are attached to a single script, and other scripts will not be aware of them. Therefore, they can be created in multiple scripts, but each of these scripts will perceive the variable as something distinct. Local variables can be created using the actions "LOCAL" and "LOCALPLAYERVAR."
+
 ## Variable Actions
 ### Create
 * [SAVE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVE) - Creates a variable.
+* [LOCAL](https://github.com/Thundermaker300/ScriptedEvents/wiki/LOCAL) - Creates a local variable.
 
 ### Delete
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE/) - Deletes a previously defined variable.
@@ -16,6 +19,7 @@ Variables are differentiated by two main types: the "Player" variable, which con
 [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) DELETE - Deletes Variable. Only needed arguments are PLAYERVAR DELETE .{Player_Variable}
 [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) ADD - Adds a player to variable.
 [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) REMOVE - Oposite of add removes player from variable.
+LOCALPLAYERVAR - Why do I have to keep make new pages for the actiong fucking hell
 
 ## Example
 The following example pulls a random NTF from a respawn wave, turns them into a Chaos, and shows them a broadcast.
