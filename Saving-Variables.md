@@ -19,7 +19,7 @@ Local variables can be used in only one script. They are variables that are atta
 * [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) DELETE - Deletes Variable. Only needed arguments are PLAYERVAR DELETE .{Player_Variable}
 * [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) ADD - Adds a player to variable.
 * [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) REMOVE - Oposite of add removes player from variable.
-* LOCALPLAYERVAR - Why do I have to keep make new pages for the actiong fucking hell
+* [LOCALPLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/LOCALPLAYERVAR) - I will not write it 4 times more the same up but only saves data in the script where it was created can’t be used in other scripts.
 
 ## Example
 The following example pulls a random NTF from a respawn wave, turns them into a Chaos, and shows them a broadcast.
