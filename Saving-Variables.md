@@ -9,7 +9,7 @@ By default, variables defined in one script can be used in any other script. If 
 
 ### Delete
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE/) - Deletes a previously defined variable.
-* [DELPLAYERVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELPLAYERVARIABLE/) - Deletes a previously defined player variable.
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) - Using PlayerVar, you can delete a variable.
 
 ## Example
 The following example pulls a random NTF from a respawn wave, turns them into a Chaos, and shows them a broadcast.
@@ -29,4 +29,10 @@ BROADCASTPLAYER {INTRUDER} 10 You're an NTF intruder. Go get 'em tiger!
 
 # Delete the variable so it isn't accidentally re-used later on.
 PLAYERVAR DELETE {INTRUDER}
+
+# Removing someone from players in shooting range because he left.
+PLAYERVAR REMOVE {Shooting_Range_Players} {SENDER}
+
+# Adding someone to shooting range because he wrote some command.
+PLAYERVAR ADD {Shooting_Range_Players} {SENDER}
 ```
