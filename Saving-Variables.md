@@ -15,15 +15,11 @@ Local variables can be used in only one script. They are variables that are atta
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE/) - Deletes a previously defined variable.
 
 ## Player Variable Actions
-[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) SAVE - Saves a player to variable ane creates the variable.
-
-[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) DELETE - Deletes Variable. Only needed arguments are PLAYERVAR DELETE .{Player_Variable}
-
-[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) ADD - Adds a player to variable.
-
-[PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) REMOVE - Oposite of add removes player from variable.
-
-LOCALPLAYERVAR - Why do I have to keep make new pages for the actiong fucking hell
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) SAVE - Saves a player to variable ane creates the variable.
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) DELETE - Deletes Variable. Only needed arguments are PLAYERVAR DELETE .{Player_Variable}
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) ADD - Adds a player to variable.
+* [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR) REMOVE - Oposite of add removes player from variable.
+* LOCALPLAYERVAR - Why do I have to keep make new pages for the actiong fucking hell
 
 ## Example
 The following example pulls a random NTF from a respawn wave, turns them into a Chaos, and shows them a broadcast.
