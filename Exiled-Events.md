@@ -5,4 +5,4 @@
 * https://github.com/Exiled-Team/EXILED/tree/master/Exiled.Events/EventArgs
 
 ## How to use them?
-* So you finded your Exiled Event *Arg*
+* So you finded your Exiled Event **Arg**
