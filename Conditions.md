@@ -9,6 +9,8 @@ Conditions support the use of [variables](https://github.com/Thundermaker300/Scr
 * `!=`
 * `>=` 
 * `<=`
+* `IN`
+* `!IN`
 
 ## AND/ON
 The keywords `AND` and `OR` can be used to join multiple conditions together into one single action (cases 6 - 10). By default, ANDs have higher priorities over ORs. However, parenthesis can be used to determine the order at which the operators are read (see cases 9 and 10 for examples of this).
