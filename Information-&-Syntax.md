@@ -11,8 +11,8 @@ Scripts can be set-up with a per-script permission system, to only allow certain
 Replace `ExampleScriptNameHere` with the name of the script, and `examplepermission` to the permission to use. The actual permission required will automatically become `script.execute.[whatever you put in the config]`.
 
 ## Comments
-Lines that start with a hashtag (`#`) character will be ignored, allowing the use of comments.
-You create multi line comment by having 2 (`##`) and you end it with 2 (`##`)
+* Lines that start with a hashtag (`#`) character will be ignored, allowing the use of comments.
+* You create multi line comment by having 2 (`##`) and you end it with 2 (`##`)
 
 ```
 ##
