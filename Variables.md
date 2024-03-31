@@ -25,6 +25,7 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `CHANCE10` - A random whole number between `1` and `10`.
 * `CHANCE20` - A random whole number between `1` and `20`.
 * `CHANCE100` - A random whole number between `1` and `100`.
+* `RAND:X:Y` - Returns a random number from provided range. If range is not provided, will return a random number from `0` to `1`.
 
 #### World Time
 * `DAYOFMONTH` - Current day of the month (1-31).
@@ -91,7 +92,7 @@ Custom player variables can be created through the `PLAYERVAR` action. The creat
 * `UPTIMEROUND` - The amount of rounds that have progressed since the server has started.
 
 #### Tickets & Respawn Waves
-* `CHAOSSPAWNS}` - Total amount of Chaos Insurgency respawns.
+* `CHAOSSPAWNS` - Total amount of Chaos Insurgency respawns.
 * `CHAOSTICKETS` - NTF spawn tickets.
 * `LASTRESPAWNTEAM` - The most recent team that spawn.
 * `LASTRESPAWNUNIT` - The most recent team's unit name.
@@ -119,6 +120,9 @@ Each variable below supports adding an `!` before it, which flips the check (Eg.
 
 ### Player variables
 These variables __CANNOT__ be used in normal commands, and can only be used in parameters that are expecting players (such as the first parameter of the `SETROLE` action).
+
+### Miscellaneous
+* `ROUND` - Returns a rounded number. Usage: `{ROUND:Variable:UP}` (Modes are UP & DOWN)
 
 #### Roles
 * Each individual RoleType can be used as a variable to get each player in that role. Eg, `{NTFCAPTAIN}` to get each alive NTF captain.
