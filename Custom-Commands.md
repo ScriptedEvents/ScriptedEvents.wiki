@@ -4,7 +4,7 @@ You can only use either `cooldown` or `player_cooldown`. If you set `cooldown` t
 Saskyč note moment:
 * If you want to have the player who executed the command use `{SENDER}` it is the same as `{EVPLAYER}`.
 
-The plugin's configs must adhere to the following structure.
+The plugin's config must follow this structure.
 ```yml
 commands:
 - name: 'test'
@@ -14,9 +14,19 @@ commands:
   type: PlayerConsole
   default_response: false
   cooldown: -1
-  player_cooldown: -1
+  player_cooldown: 5
   run:
   - 'setrole'
+- name: 'test2'
+  enabled: true
+  description: 'This is an example how to create second command'
+  permission: ''
+  type: RemoteAdmin
+  default_response: false
+  cooldown: -1
+  player_cooldown: -1
+  run:
+  - 'sex'
 ```
 
 The parameters are outlined below:
