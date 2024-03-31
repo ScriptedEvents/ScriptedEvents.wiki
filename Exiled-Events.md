@@ -1,5 +1,3 @@
-## Exiled Events
-
 ### What Are Exiled Events?
 Exiled Events are triggers that execute when specific actions occur within the game, such as a player changing roles.
 
