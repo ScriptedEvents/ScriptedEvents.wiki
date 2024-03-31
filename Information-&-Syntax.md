@@ -12,14 +12,14 @@ Replace `ExampleScriptNameHere` with the name of the script, and `examplepermiss
 
 ## Comments
 Lines that start with a hashtag (`#`) character will be ignored, allowing the use of comments.
-You create multi line comment by having 3 (`###`) and you end it with 3 (`#`)
+You create multi line comment by having 2 (`##`) and you end it with 2 (`##`)
 
 ```
-###
+##
 This
 is
 multi
 line
 comment
-###
+##
 ```
