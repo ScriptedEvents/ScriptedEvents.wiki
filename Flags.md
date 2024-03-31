@@ -13,6 +13,12 @@ The `!-- DEBUG` flag enables debug logs for the script it is defined in.
 ## Help Reponse
 The `!-- HELPRESPONSE` flag is added automatically to files generated via the `HELP <INPUT> FILE` action. This flag makes a file completely undetectable by the plugin.
 
+## No Safety
+The `!-- NOSAFETY` flag removes the delay between actions.
+
+## Better Safety
+The `!-- BETTERSAFETY` flag does the same as no safety, but instead of removing the delay, it will introduce a 5 millisecond delay.
+
 ## Suppress Warnings
 The `!-- SUPPRESSWARNINGS` flag disables all non-fatal warnings from command execution.
 
