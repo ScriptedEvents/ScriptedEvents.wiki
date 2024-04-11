@@ -10,7 +10,7 @@ ScriptedEvents has two main uses:
 * Semi-automated events - Enables your server to have unique admin events, such as a "hide and seek" game where you can define the rules!
 
 ## Informational Pages
-### [Getting Started](https://github.com/Thundermaker300/ScriptedEvents/wiki/Getting-Started)
+* ### [Getting Started](https://github.com/Thundermaker300/ScriptedEvents/wiki/Getting-Started)
 * [Information & Syntax](https://github.com/Thundermaker300/ScriptedEvents/wiki/Information-&-Syntax)
 * [Conditions](https://github.com/Thundermaker300/ScriptedEvents/wiki/Conditions)
 * [Flags](https://github.com/Thundermaker300/ScriptedEvents/wiki/Flags)
