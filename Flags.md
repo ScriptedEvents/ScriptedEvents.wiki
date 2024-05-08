@@ -8,7 +8,7 @@ The `!-- ADMINEVENT` flag prevents the script from running automatically, requir
 The `!-- DISABLE` flag disables the script entirely. Scripts with this flag can be read via the "script read" command, but they cannot be executed by any command or by configs.
 
 ## Debug
-The `!-- DEBUG` flag enables debug logs for the script it is defined in.
+The `!-- DEBUG` flag enables debug logs for the script it is defined in. If the plugin's `debug` config is enabled, this flag will have no functionality as debug logs will be enabled for all scripts.
 
 ## Help Reponse
 The `!-- HELPRESPONSE` flag is added automatically to files generated via the `HELP <INPUT> FILE` action. This flag makes a file completely undetectable by the plugin.
