@@ -13,22 +13,6 @@ Of course! Using the `shelp` command, provide the name of an action, variable, e
 ### Does the documentation automatically update?
 As of Version 3.0.0, no. However, SE will detect when the plugin has updated but the documentation has not, and will prompt you to re-run the `shelp GENERATE` command. Re-generating documentation deletes all previous documentation.
 
-### I have more questions
+### I have more questions!!!
 Join our discord Server: [https://discord.gg/3j54zBnbbD](https://discord.gg/3j54zBnbbD)
-
-
-# ScriptedEvents Wiki (Legacy)
-Welcome to the ScriptedEvents wiki! This wiki covers every feature of ScriptedEvents, and how they can be used to make automated and semi-automated events for your server.
-
-ScriptedEvents has two main uses:
-* Automation - Enables your server to have unique, per-round events, such as custom blackouts, custom automatic warhead, etc. You can make what you can think of!
-* Semi-automated events - Enables your server to have unique admin events, such as a "hide and seek" game where you can define the rules!
-
-## Informational Pages
-* # [Getting Started](https://github.com/Thundermaker300/ScriptedEvents/wiki/Getting-Started)
-* [Information & Syntax](https://github.com/Thundermaker300/ScriptedEvents/wiki/Information-&-Syntax)
-* [Conditions](https://github.com/Thundermaker300/ScriptedEvents/wiki/Conditions)
-* [Flags](https://github.com/Thundermaker300/ScriptedEvents/wiki/Flags)
-* [Custom Commands](https://github.com/Thundermaker300/ScriptedEvents/wiki/Custom-Commands)
-* [Saving Variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Saving-Variables)
 
