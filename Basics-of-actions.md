@@ -106,7 +106,7 @@ PRINT Hello, World!
 ```
 A pound sign (or a hashtag) `#` represents a comment, which Scripted Events will ignore. This comment will help us better understand how the action works.
 
-First is the action name itself. It doesn't change so we can just add it as it is like so:
+First is the action name itself, which we can add right off the bat.
 ```
 PRINT Hello, World!
 
