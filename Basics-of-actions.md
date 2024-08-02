@@ -98,4 +98,60 @@ While it can be quite intimidating at first, it is very helpful once you know wh
 ### `Usage: LIGHTSOFF <ROOM> <DURATION>`
 This shows us how to use the action. You can see the order in which `<ROOM>` and `<DURATION>` arguments are used.
 Let's open your `MyScript.txt` file and add `# LIGHTSOFF <ROOM> <DURATION>` below the `PRINT` action.
+```
+PRINT Hello, World!
 
+# LIGHTSOFF <ROOM> <DURATION>
+
+```
+A pound sign (or a hashtag) `#` represents a comment, which Scripted Events will ignore. This comment will help us better understand how the action works.
+
+First is the action name itself. It doesn't change so we can just add it as it is like so:
+```
+PRINT Hello, World!
+
+# LIGHTSOFF <ROOM> <DURATION>
+LIGHTSOFF
+```
+
+### `Arguments:`
+Info under this tag tells us about the arguments and what they represent. Let's look at the first argument.
+```
+<room>
+  Required: YES
+  Type: Room List
+  The room to flicker the lights off.
+```
+
+- It's required, so if we don't provide it we will get an error.
+- It can only be a list of rooms
+- Lights will flicker only in rooms we provide
+
+Fortunately, we don't have to go anywhere else to find what rooms are valid, since all of them are already provided. Unfortunately, this is an exception rather than the rule.
+
+Let's say we want to blackout the entire heavy containment zone, in that case we will use HeavyContainment.
+```
+PRINT Hello, World!
+
+# LIGHTSOFF <ROOM> <DURATION>
+LIGHTSOFF HeavyContainment
+```
+
+Great! Let's check the next one:
+```
+<duration>
+  Required: YES
+  Type: Float (Number)
+  The duration of the lights out.
+```
+We can see that we need a duration, but it doesn't say which unit to use. Fortunately, SE is [SI](https://en.wikipedia.org/wiki/International_System_of_Units) complient, so we use need to use the dafault time unit, which are seconds.
+
+Let's say we want the blackout to last for 30 seconds. Your script should now look like this:
+```
+PRINT Hello, World!
+
+# LIGHTSOFF <ROOM> <DURATION>
+LIGHTSOFF HeavyContainment 30
+```
+
+# That's it!
