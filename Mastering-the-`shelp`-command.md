@@ -3,7 +3,7 @@
 It allows you to get documentation about actions, variables, enums and more!
 
 ## How to use `shelp`?
-It's very simple. Just run the `shelp` command in your **SERVER** console (not RemoteAdmin!!!). There are 2 things that can happen:
+It's very simple. Just run the `shelp` command in your **server** console (**not RemoteAdmin**). There are 2 things that can happen:
 
 1. A text file will open up on your screen (the desired effect)
 
@@ -32,6 +32,9 @@ generate_actions: y
 ```
 
 You can then run the `shelp gdone` command, which will generate the documentation in the `Documentation` folder.
+
+### Does the documentation automatically update?
+As of Version 3.0.0, no. However, SE will detect when the plugin has updated but the documentation has not, and will prompt you to re-run the shelp GENERATE command. Re-generating documentation deletes all previous documentation.
 
 
 ## `shelp` - ALL ACTIONS
