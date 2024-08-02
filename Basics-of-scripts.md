@@ -8,7 +8,7 @@ Create a `.txt` file in the mentioned folder like `MyScript.txt` - this will be 
 You can name your script however you want, but we suggest you stick with the "MyScript" name for now.
 Add this to the script to check if it works:
 ```
-PRINT Hello!
+PRINT Hello, World!
 ```
 
 # How do I run a script?
