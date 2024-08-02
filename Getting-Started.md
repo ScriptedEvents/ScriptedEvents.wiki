@@ -17,5 +17,5 @@ If you're on the server itself, use the `run MyScript` command in the ___Remote 
 You can also run it from the ___Server console___ by adding `/` before the command, so `/run MyScript` (this works for every ___Remote Admin___ command btw)
 
 # That's it!
-Want to learn more? How about the (most important command in Scripted Events)[https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command}?
+Want to learn more? How about the [most important command in Scripted Events](https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command)?
 You have successfully made your first script. We encourage you to explore Scripted Events as much as you want, and if you get stuck at some point, join our [discord server](https://discord.com/invite/3j54zBnbbD) for speedy support!
