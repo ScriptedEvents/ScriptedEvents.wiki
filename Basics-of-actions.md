@@ -155,3 +155,5 @@ LIGHTSOFF HeavyContainment 30
 ```
 
 # That's it!
+Might we intrest you in something?
+### -> [Join our discord server!](https://discord.com/invite/3j54zBnbbD)
