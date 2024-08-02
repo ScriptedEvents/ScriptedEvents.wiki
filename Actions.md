@@ -1,4 +1,6 @@
-## This tutorial assumes that you know the `[shelp[(https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command)` command
+# This tutorial assumes you know
+- **[The shelp command](https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command)** 
+- **[Basics of scripts]()**
 
 # What are actions?
 - Actions are the building blocks of a script
