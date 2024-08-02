@@ -123,7 +123,7 @@ Info under this tag tells us about the arguments and what they represent. Let's 
   The room to flicker the lights off.
 ```
 
-- It's required, so if we don't provide it we will get an error.
+- It's required, so if we don't provide it we will get an error
 - It can only be a list of rooms
 - Lights will flicker only in rooms we provide
 
