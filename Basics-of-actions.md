@@ -144,7 +144,7 @@ Great! Let's check the next one:
   Type: Float (Number)
   The duration of the lights out.
 ```
-We can see that we need a duration, but it doesn't say which unit to use. Fortunately, SE is [SI](https://en.wikipedia.org/wiki/International_System_of_Units) complient, so we use need to use the dafault time unit, which are seconds.
+We can see that we need a duration, but it doesn't say which unit to use. Fortunately, SE is [SI](https://en.wikipedia.org/wiki/International_System_of_Units) complient, so we use need to use the default time unit, which are seconds.
 
 Let's say we want the blackout to last for 30 seconds. Your script should now look like this:
 ```
