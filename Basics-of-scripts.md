@@ -17,6 +17,5 @@ If you're on the server itself, use the `run MyScript` command in the ___Remote 
 You can also run it from the ___Server console___ by adding `/` before the command, so `/run MyScript` (this works for every ___Remote Admin___ command btw)
 
 ## That's it!
-Might we intrest you in something?
-### -> [The most important command in Scripted Events](https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command)
+### -> Next suggested tutorial: [The `shelp` command](https://github.com/Thundermaker300/ScriptedEvents/wiki/Basics-of-the-shelp-command)
 ### -> [Join our discord server!](https://discord.com/invite/3j54zBnbbD)
