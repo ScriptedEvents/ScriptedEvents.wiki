@@ -3,9 +3,7 @@
 - **[Basics of scripts](https://github.com/Thundermaker300/ScriptedEvents/wiki/Basics-of-scripts)**
 
 # What are actions?
-- Actions are the building blocks of a script
-- Every action has a very specific purpose, like adding items or setting player health
-- They take some inputs, but never return any values
+Actions are basically like commands in any game. They take some inputs and then do something by themself.
 
 # How do actions work?
 It's very simple; the first word (usually capitalized) is the action name, and everything after it are it's arguments.
@@ -127,7 +125,15 @@ Info under this tag tells us about the arguments and what they represent. Let's 
 - It can only be a list of rooms
 - Lights will flicker only in rooms we provide
 
-Fortunately, we don't have to go anywhere else to find what rooms are valid, since all of them are already provided. Unfortunately, this is an exception rather than the rule.
+This is what will happen if you don't provide all the required arguments:
+```
+[WARN] [ScriptedEvents] The 'LIGHTSOFF' action requires 2 argument(s) (<room>, <duration>) [Error Code: SE-130] [Run 'shelp SE-130' in server console for more details]
+```
+
+Fortunately, we don't have to go anywhere else to find what rooms are valid, since all of them are already provided. 
+
+> [!NOTE]
+> If something like this is not provided (like e.g. RoleTypeId), you can try to use `shelp <input type>` (so `shelp RoleTypeId`) and see if that works.
 
 Let's say we want to blackout the entire heavy containment zone, in that case we will use HeavyContainment.
 ```
@@ -146,6 +152,15 @@ Great! Let's check the next one:
 ```
 We can see that we need a duration, but it doesn't say which unit to use. Fortunately, SE is [SI](https://en.wikipedia.org/wiki/International_System_of_Units) complient, so we use need to use the default time unit, which are seconds.
 
+> [!IMPORTANT]
+> There are 2 types of numbers: Ints and Floats
+>
+> Float numbers represent any number (like 0.314)
+>
+> Integer numbers represent any WHOLE number (like 69)
+>
+> Any integer is a float, but not every float is an integer.
+
 Let's say we want the blackout to last for 30 seconds. Your script should now look like this:
 ```
 PRINT Hello, World!
@@ -153,6 +168,8 @@ PRINT Hello, World!
 # LIGHTSOFF <ROOM> <DURATION>
 LIGHTSOFF HeavyContainment 30
 ```
+
+Now try running your script to see the lights turn off, and explore other actions using the `shelp` command!
 
 # That's it!
 Might we intrest you in something?
