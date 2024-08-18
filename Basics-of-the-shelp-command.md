@@ -157,3 +157,4 @@ Options:
 
 ## That's it!
 ### -> Next suggested tutorial: [Basics of actions](https://github.com/ScriptedEvents/ScriptedEvents/wiki/Basics-of-actions)
+### -> [Join our discord server!](https://discord.com/invite/3j54zBnbbD)
