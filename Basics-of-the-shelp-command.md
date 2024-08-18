@@ -1,6 +1,10 @@
 ## What is the `shelp` command?
-`shelp` is a very special command which every SE user should know. 
+`shelp` is a very special command which every Scripted Events user should know. 
 It allows you to get documentation about actions, variables, enums and more!
+
+> [!IMPORTANT]
+> You do not have to know what actions, variables or enums are for now. Just recognize the patterns and come back later once you need to refresh your knowledge.
+
 
 ## How to use `shelp`?
 It's very simple. Just run the `shelp` command in your **server** console (**not RemoteAdmin**). There are 2 things that can happen:
@@ -9,12 +13,18 @@ It's very simple. Just run the `shelp` command in your **server** console (**not
 
 2. A text file will be created, but not opened. 
 
-When this happens, you will have to manually go to the specified location of the file. This can be found in the error it generates:
+When this happens, you will have to manually go to the specified location of the file in the server file system. This can be found in the error it generates:
 ```
 File was created successfully, but an error occurred when opening external text editor (likely due to permissions). 
 File will expire in 5 minutes and is located at: /home/container/.config/EXILED/Configs/ScriptedEvents/HelpCommandResponse.txt.
 ```
 This is something you will have to do all the time when using the `shelp` command.
+
+> [!TIP]
+> The `shelp` command is used only in the server console. If you want to use it in Remote Admin, you can use the `act help` command, since HELP is an action.
+
+> [!NOTE]
+> All of the showcased generated files below will end in `...`, this means that there is more content beyond what is shown.
 
 ## `shelp` - ENTIRE DOCUMENTATION
 `shelp generate` will generate and open a `generator_config.txt` file. **Please read the error message if this is not the case.**
@@ -33,8 +43,8 @@ generate_actions: y
 
 You can then run the `shelp gdone` command, which will generate the documentation in the `Documentation` folder.
 
-### Does the documentation automatically update?
-As of Version 3.0.0, no. However, SE will detect when the plugin has updated but the documentation has not, and will prompt you to re-run the shelp GENERATE command. Re-generating documentation deletes all previous documentation.
+> [!NOTE]
+> The documentation does not regenerate after a plugin version update. You will be prompted to regenerate the documentation by hand.
 
 
 ## `shelp` - ALL ACTIONS
