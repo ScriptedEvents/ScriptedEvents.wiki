@@ -1,5 +1,5 @@
 # This tutorial assumes you know
-- **[The shelp command](https://github.com/Thundermaker300/ScriptedEvents/wiki/Mastering-the-%60shelp%60-command)** 
+- **[Basics of the shelp command](https://github.com/ScriptedEvents/ScriptedEvents/wiki/Basics-of-the-shelp-command)** 
 - **[Basics of scripts](https://github.com/Thundermaker300/ScriptedEvents/wiki/Basics-of-scripts)**
 
 # What are actions?
