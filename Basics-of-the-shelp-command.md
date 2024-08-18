@@ -154,3 +154,6 @@ Options:
 5 - Scp049
 ...
 ```
+
+## That's it!
+### -> Next suggested tutorial: [Basics of actions](https://github.com/ScriptedEvents/ScriptedEvents/wiki/Basics-of-actions)
