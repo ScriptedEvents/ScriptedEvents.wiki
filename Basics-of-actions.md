@@ -11,7 +11,13 @@ All arguments are seperated by spaces.
 
 `ACTIONNAME` `ActionArg1` `ActionArg2` `and` `so` `on...`
 
-Let's take a look at the `LIGHTSOFF` action and follow along with it's documentation.
+Let's take a look at the `LIGHTSOFF` action and follow along with it's `shelp` command documentation. 
+
+> [!TIP]
+> This tutorial could be outdated.
+>
+> Use `shelp LIGHTSOFF` command by yourself to verify that the LIGHTSOFF action implementation is still the same.
+
 ```
 + LIGHTSOFF +
 Turns all the lights off for a given period of time.
@@ -125,10 +131,11 @@ Info under this tag tells us about the arguments and what they represent. Let's 
 - It can only be a list of rooms
 - Lights will flicker only in rooms we provide
 
-This is what will happen if you don't provide all the required arguments:
-```
-[WARN] [ScriptedEvents] The 'LIGHTSOFF' action requires 2 argument(s) (<room>, <duration>) [Error Code: SE-130] [Run 'shelp SE-130' in server console for more details]
-```
+> [!NOTE]
+> This is what will happen if you don't provide all the required arguments:
+> ```
+> [WARN] [ScriptedEvents] The 'LIGHTSOFF' action requires 2 argument(s) (<room>, <duration>) [Error Code: SE-130] [Run 'shelp SE-130' in server console for more details]
+> ```
 
 Fortunately, we don't have to go anywhere else to find what rooms are valid, since all of them are already provided. 
 
