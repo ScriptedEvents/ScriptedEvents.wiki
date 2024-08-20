@@ -142,7 +142,7 @@ Fortunately, we don't have to go anywhere else to find what rooms are valid, sin
 > [!NOTE]
 > If something like this is not provided (like e.g. RoleTypeId), you can try to use `shelp <input type>` (so `shelp RoleTypeId`) and see if that works.
 
-Let's say we want to blackout the entire heavy containment zone, in that case we will use HeavyContainment.
+Let's say we want to blackout the entire heavy containment zone, in that case we will use HeavyContainment, as specified in the documentation.
 ```
 PRINT Hello, World!
 
