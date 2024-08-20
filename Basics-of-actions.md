@@ -9,7 +9,7 @@ Actions are basically like commands in any game. They take some inputs and then 
 It's very simple; the first word (usually capitalized) is the action name, and everything after it are it's arguments.
 All arguments are seperated by spaces.
 
-`ACTIONNAME` `ActionArg1` `ActionArg2` `and so on...`
+`ACTIONNAME` `ActionArg1` `ActionArg2` `and` `so` `on...`
 
 Let's take a look at the `LIGHTSOFF` action and follow along with it's documentation.
 ```
