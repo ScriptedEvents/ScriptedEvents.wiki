@@ -1,7 +1,21 @@
+## Before you start
+Make sure you have Scripted Events properly installed:
+- Install `ScriptedEvents.dll` from the latest release on github.
+- Put it inside of the `EXILED -> Plugins` folder.
+- Restart the server using the `sr` command.
+- Check if there is a `ScriptedEvents` folder in the `EXILED -> Configs` folder.
+
+> [!TIP]
+> If the `ScriptedEvents` folder is missing, try the following, check if there aren't any errors mentioning Scripted Events.
+>
+> The most common issue is having an incorrect EXILED version.
+
 ## Where do I make a script?
-After installing the plugin from the latest release on github and restarting the server, go to `EXILED -> Configs -> ScriptedEvents -> Scripts` in the server file system.
+After successfully installing Scripted Events, go to `EXILED -> Configs -> ScriptedEvents -> Scripts` in the server file system.
 In this folder, every `.txt` file will be treated as a script and will be able to be ran. 
 You can also create more folders inside the `Scripts` folder; scripts from those folders will also work.
+
+
 
 ## How do I make a script?
 Create a `.txt` file in the mentioned folder like `MyScript.txt` - this will be your script.
