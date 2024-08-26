@@ -166,7 +166,7 @@ We can see that we need a duration, but it doesn't say which unit to use. Fortun
 >
 > Integer numbers represent any WHOLE number (like 69)
 >
-> Any integer is a float, but not every float is an integer.
+> Every integer is a float, but not every float is an integer.
 
 Let's say we want the blackout to last for 30 seconds. Your script should now look like this:
 ```
