@@ -1,50 +1,49 @@
 ## What is the `shelp` command?
-`shelp` is a very special command which every Scripted Events user should know. 
-It allows you to get documentation about actions, variables, enums and more!
+`shelp` is a documentation command. 
+It allows you to get documentation about all actions, variables and enums available.
 
 > [!IMPORTANT]
 > You do not have to know what actions, variables or enums are for now. Just recognize the patterns and come back later once you need to refresh your knowledge.
 
 
 ## How to use `shelp`?
-It's very simple. Just run the `shelp` command in your **server** console (**not RemoteAdmin**). There are 2 things that can happen:
+It's very simple. Just run the `shelp` command in your server console (not Remote Admin). There are 2 things that can happen:
 
-1. A text file will open up on your screen (the desired effect)
+1. A text file will open up on your screen (the desired effect).
 
-2. A text file will be created, but not opened. 
+2. A text file will be created, but not opened. The cause is likely the usage of Pterodactyl.
 
+Pterodactyl does not like opening files on demand and will generally throw a permission error. It will still generate the file inside your `EXILED -> Configs -> ScriptedEvents` folder, it will just not open it.
 When this happens, you will have to manually go to the specified location of the file in the server file system. This can be found in the error it generates:
 ```
 File was created successfully, but an error occurred when opening external text editor (likely due to permissions). 
 File will expire in 5 minutes and is located at: /home/container/.config/EXILED/Configs/ScriptedEvents/HelpCommandResponse.txt.
+
 ```
-This is something you will have to do all the time when using the `shelp` command.
 
 > [!TIP]
-> The `shelp` command is used only in the server console. If you want to use it in Remote Admin, you can use the `act help` command, since HELP is an action.
+> The `shelp` command is a server command only. You can use the `act help` command if you wish to use it while inside Remote Admin.
 
 > [!NOTE]
 > All of the showcased generated files below will end in `...`, this means that there is more content beyond what is shown.
 
 ## `shelp` - ENTIRE DOCUMENTATION
-`shelp generate` will generate and open a `generator_config.txt` file. **Please read the error message if this is not the case.**
-
-This file is the config where you can select if you want specific things to generate. The file generated should look similar to this:
+The `shelp generate` command will generate and open a `generator_config.txt` file. This file is the config of the generator and should look similar to this:
 ```
 # Please change each 'y' to a 'n' if you do not want the associated files generated. More files = more space taken up on PC.
 
 # Whether or not to generate pre-written SE tutorials.
 generate_tutorials: y
-
-# Whether or not to generate documentation for actions.
-generate_actions: y
 ...
 ```
 
-You can then run the `shelp gdone` command, which will generate the documentation in the `Documentation` folder.
+> [!IMPORTANT]
+> Pterodactyl will also block this file from opening, and you will have to manually open it.
+
+After confirming the content of the config, run the `shelp gdone` command, which will generate the entire documentation in the `EXILED -> Configs -> ScriptedEvents -> Documentation` folder.
 
 > [!NOTE]
-> The documentation does not regenerate after a plugin version update. You will be prompted to regenerate the documentation by hand.
+> The documentation does not automatically update when a plugin is updated. You will be prompted to regenerate the documentation by hand, if there is a version mismatch.
 
 
 ## `shelp` - ALL ACTIONS
@@ -58,10 +57,6 @@ List of all actions. For more information on each action, run the HELP <ACTIONNA
 CLEARBROADCASTS : Clears all broadcasts for specified player(s).
 HINT : Broadcasts a hint to specific player(s).
 COUNTDOWN : Displays a countdown on the player(s) screens (using broadcasts).
-BROADCAST : Broadcasts a message to specific player(s).
-
-== C.A.S.S.I.E Actions ==
-CASSIEPLAYER : Makes a cassie announcement for specified players.
 ...
 ```
 
