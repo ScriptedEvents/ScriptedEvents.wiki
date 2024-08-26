@@ -1,3 +1,15 @@
+# Welcome to the Wiki!
+> [!NOTE]
+This wiki is currently under reconstruction. 
+
+Here you can find all the necessary information to start working with the plugin.
+
+- how to install the plugin
+- how to write a script
+
+
+
+# Old documentation 
 # Notice for documentation:
 Starting with Version 3.0.0 of Scripted Events, documentation can now be hosted entirely on your computer.
 
