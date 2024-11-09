@@ -26,5 +26,9 @@ The `!-- SUPPRESSWARNINGS` flag disables all non-fatal warnings from command exe
 ## Debug
 The `!-- DEBUG` flag enables debug logs for the script it is defined in. If the plugin's `debug` config is enabled, this flag will have no functionality as debug logs will be enabled for all scripts.
 
+## Custom event
+Scripted Events enables you to subscribe to custom events the same way you would with an `!-- EVENT` flag. 
+Simply use the `TRIGGER MyCustomEvent` action, and all scripts that have a flag `!-- CUSTOMEVENT MyCustomEvent` will execute as result.
+
 ## Help Reponse
 The `!-- HELPRESPONSE` flag is added automatically to files generated via the `HELP <INPUT> FILE` action. This flag makes a file completely undetectable by the plugin.
